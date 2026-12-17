@@ -1,0 +1,13 @@
+﻿@import "tailwindcss";
+
+@theme {
+  --color-brand: #DC2626;
+  --color-highlight: #FACC15;
+  --color-asphalt: #0F172A;
+  --color-slate: #1E293B;
+  --color-whatsapp: #25D366;
+  --font-heading: "Roboto Condensed", "Arial Narrow", Arial, sans-serif;
+  --font-body: "Open Sans", Arial, sans-serif;
+}
+
+
